@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kaisse99/white-wine-alcohol-prediction-pycaret/blob/main/white_wine_alcohol_regression.ipynb)
 
-Final research project for the AI course. A regression model that predicts the **alcohol content (% vol)** of white wines from their lab measurements, built with the [PyCaret](https://pycaret.org/) low-code machine learning library.
+A machine learning research project on predicting the **alcohol content (% vol)** of white wines from their lab measurements, built with the [PyCaret](https://pycaret.org/) low-code machine learning library.
 
 **Video presentation:** [VIDEO LINK]
 
