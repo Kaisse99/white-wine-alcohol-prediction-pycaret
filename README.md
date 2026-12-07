@@ -72,7 +72,9 @@ PyCaret's latest stable release (3.3.2) is picky about versions. These are the i
 | **`pip install pycaret[full]`** | Fails on some machines (it pins an old CatBoost with no build available) | Install `pycaret` plus `catboost` separately, as below |
 | **macOS: LightGBM / XGBoost** | `Library not loaded: libomp.dylib` | `brew install libomp` |
 | **macOS: tuning hangs** | `tune_model` freezes at 0% CPU (parallel workers + OpenMP deadlock) | The notebook already sets `n_jobs=1` in `setup()` |
+| **Colab: red `ERROR` after the install cell** | `pip's dependency resolver ... google-colab requires pandas==2.2.2, but you have pandas 2.1.4 ...` and many `WARNING: Ignoring invalid distribution ~andas` lines | **Safe to ignore.** PyCaret needs older pandas, numpy, scipy and scikit-learn, and pip is just warning that other preinstalled Colab packages (plotnine, xarray, umap…) want newer ones. This notebook doesn't use them |
 | **`evaluate_model`** | Shows nothing on GitHub / in the saved file | It's an interactive widget, so it only appears while the notebook is running |
+| **`evaluate_model`: `TypeError: Plot not supported for this estimator`** | Appears when clicking **Validation Curve**, **Feature Importance** or **Decision Tree** in the widget | **Expected.** The best model is a stacking ensemble, which has no single hyperparameter, feature importances or tree to plot. Click another tab (Residuals, Prediction Error, Cooks Distance, Learning Curve…). Feature importance for the tuned LightGBM is shown separately in step 9 |
 
 A full run of the notebook takes about **10–15 minutes**.
 
