@@ -4,7 +4,7 @@
 
 A machine learning research project on predicting the **alcohol content (% vol)** of white wines from their lab measurements, built with the [PyCaret](https://pycaret.org/) low-code machine learning library.
 
-**Video presentation:** [VIDEO LINK]
+**Video presentation:** https://youtu.be/FYZ_Qllt2pE
 
 ## Abstract
 This project predicts the alcohol content (% vol) of Portuguese "Vinho Verde" white wines from their physicochemical and sensory measurements, using the UCI Wine Quality dataset (4,898 white wine samples, 11 input attributes). The task was treated as a regression problem and solved with the PyCaret library. The data was split into 70% training and 30% hold-out test sets. Features were z-score normalized, the target was Yeo-Johnson transformed, and 19 regression algorithms were compared with 10-fold cross-validation. The best models were then tuned, ensembled (bagging, boosting), blended and stacked. The best model was a Stacking Regressor that combines CatBoost, LightGBM and Extra Trees with a Linear Regression meta-model. On the unseen test set it achieved R² = 0.942, RMSE = 0.296, MAE = 0.213 and MAPE = 2.0%. For comparison, the Linear Regression benchmark scored R² = 0.909, and simply predicting the mean gives an MAE of about 1.03. Feature importance and SHAP analysis showed that density and residual sugar are by far the strongest predictors of alcohol, which is consistent with the physics of wine: ethanol is less dense than water, while sugar increases density.
